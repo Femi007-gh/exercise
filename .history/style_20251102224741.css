@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 500px;
+  background: white;
+  margin: auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+}
+
+.task {
+  background: #e8f5e9;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+h3 {
+  color: #2e7d32;
+  margin-bottom: 5px;
+}
+
+p {
+  background: white;
+  padding: 5px 8px;
+  border-radius: 5px;
+}
